@@ -132,3 +132,8 @@ Minimal by design. For details, explore:
 - `src/ls_to_neo4j/` for ingestion and CLI
 - `src/agents/` for the Guardian agent
 - `src/mcp/` for the MCP server and tools
+
+
+## LangChain App Used
+
+[YT-Navigator](https://github.com/wassim249/YT-Navigator)
